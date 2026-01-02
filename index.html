@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Internal Knowledge Base</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Internal Knowledge Base</h1>
+    <p>
+        This platform contains internal articles, archived notes, and documentation
+        related to web technologies, programming, and system design.
+    </p>
+</header>
+
+<section class="article">
+    <h2>History of Web Development</h2>
+    <p>
+        The web has evolved from static documents to highly interactive applications.
+        Modern browsers execute complex JavaScript code and dynamically manipulate
+        the Document Object Model (DOM).
+    </p>
+    <p>
+        While these features improve usability, they also introduce new classes
+        of security risks if not handled correctly.
+    </p>
+</section>
+
+<section class="article">
+    <h2>Client-Side Rendering</h2>
+    <p>
+        Client-side rendering allows applications to update content without
+        refreshing the page. This approach relies heavily on JavaScript and DOM APIs.
+    </p>
+    <p>
+        Legacy code and rushed implementations may leave unexpected behaviors
+        in production systems.
+    </p>
+</section>
+
+<section class="article">
+    <h2>Search the Archive</h2>
+    <p>
+        Use the internal search below to locate archived documentation.
+        Results are rendered dynamically for performance reasons.
+    </p>
+
+    <input id="searchBox" placeholder="Search articles...">
+    <button onclick="doSearch()">Search</button>
+</section>
+
+<hr>
+
+<section>
+    <h2>Search Results</h2>
+    <div id="results">
+        <p>No results yet.</p>
+    </div>
+</section>
+
+<footer>
+    <p>
+        © 2026 Internal Systems Department  
+        For educational use only.
+    </p>
+    <p>
+        Note: Some rendering logic is handled dynamically on the client side.
+    </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
